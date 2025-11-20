@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术规格 - LensX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.2/echarts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-effect { backdrop-filter: blur(20px); background: rgba(255, 255, 255, 0.1); }
+        .text-gradient { background: linear-gradient(135deg, #007AFF, #5856D6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .spec-card { transition: all 0.3s ease; }
+        .spec-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .reveal { opacity: 0; transform: translateY(30px); }
+        .revealed { opacity: 1; transform: translateY(0); transition: all 0.8s ease; }
+        .comparison-table { overflow-x: auto; }
+        .price-card { transition: all 0.3s ease; }
+        .price-card:hover { transform: scale(1.05); }
+        .price-card.featured { border: 2px solid #007AFF; }
+    </style>
+<base target="_blank">
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <nav class="fixed top-0 w-full z-50 glass-effect border-b border-gray-200/20 bg-white/80">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold text-gradient">LensX</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition-colors">首页</a>
+                    <a href="features.html" class="text-gray-700 hover:text-blue-600 transition-colors">功能</a>
+                    <a href="#specs" class="text-blue-600 font-medium">规格</a>
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition-colors">预约体验</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-16 bg-gradient-to-br from-blue-50 to-purple-50">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold text-gray-900 mb-6 reveal">
+                LensX 技术<span class="text-gradient">规格</span>
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto reveal">
+                了解 LensX 智能眼镜的详细技术参数，选择最适合您的配置
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <img src="resources/hero-glasses.png" alt="LensX 智能眼镜" class="w-full max-w-md mx-auto">
+                </div>
+                <div class="reveal">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">LensX Pro</h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        采用最先进的微显示技术和人工智能算法，为您带来前所未有的智能体验。
+                        轻量化设计，强大功能，让科技与生活完美融合。
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-blue-600 mb-2">35g</div>
+                            <div class="text-gray-600">超轻重量</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600 mb-2">8h</div>
+                            <div class="text-gray-600">续航时间</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-600 mb-2">1080p</div>
+                            <div class="text-gray-600">高清显示</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-orange-600 mb-2">50+</div>
+                            <div class="text-gray-600">支持语言</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">详细规格</h2>
+                <p class="text-xl text-gray-600">专业级配置，满足您的各种需求</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5l-1 2v1h8v-1l-1-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 12H3V5h18v10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">显示屏</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">类型</span>
+                            <span class="font-medium">Micro-OLED</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">分辨率</span>
+                            <span class="font-medium">1920×1080</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">亮度</span>
+                            <span class="font-medium">1000尼特</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">刷新率</span>
+                            <span class="font-medium">120Hz</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">视场角</span>
+                            <span class="font-medium">52度</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M15 9H9v6h6V9zm-2 4h-2v-2h2v2zm8-2V9h-2V7c0-1.1-.9-2-2-2h-2V3h-2v2H9V3H7v2H5c-1.1 0-2 .9-2 2v2H1v2h2v2H1v2h2v2c0 1.1.9 2 2 2h2v2h2v-2h2v2h2v-2h2c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">硬件配置</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">处理器</span>
+                            <span class="font-medium">Snapdragon XR2</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">内存</span>
+                            <span class="font-medium">8GB LPDDR5</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">存储</span>
+                            <span class="font-medium">128GB UFS 3.1</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">重量</span>
+                            <span class="font-medium">35克</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">材质</span>
+                            <span class="font-medium">航空铝合金</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">摄像头</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">主摄像头</span>
+                            <span class="font-medium">12MP f/1.8</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">超广角</span>
+                            <span class="font-medium">8MP f/2.2</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">视频录制</span>
+                            <span class="font-medium">4K@60fps</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">防抖</span>
+                            <span class="font-medium">光学防抖</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">夜景模式</span>
+                            <span class="font-medium">AI增强</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">电池续航</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">电池容量</span>
+                            <span class="font-medium">500mAh</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">使用时间</span>
+                            <span class="font-medium">8小时</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">待机时间</span>
+                            <span class="font-medium">72小时</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">快充支持</span>
+                            <span class="font-medium">15分钟2小时</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">充电方式</span>
+                            <span class="font-medium">无线充电</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.07 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">连接性</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Wi-Fi</span>
+                            <span class="font-medium">Wi-Fi 6E</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">蓝牙</span>
+                            <span class="font-medium">5.3</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">5G</span>
+                            <span class="font-medium">Sub-6GHz</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">GPS</span>
+                            <span class="font-medium">双频GPS</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">NFC</span>
+                            <span class="font-medium">支持</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="spec-card bg-gray-50 rounded-2xl p-8">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-yellow-600" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-6">传感器</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">加速度计</span>
+                            <span class="font-medium">3轴</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">陀螺仪</span>
+                            <span class="font-medium">3轴</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">磁力计</span>
+                            <span class="font-medium">3轴</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">环境光</span>
+                            <span class="font-medium">自适应</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">距离传感器</span>
+                            <span class="font-medium">红外</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">性能对比</h2>
+                <p class="text-xl text-gray-600">与市场主流产品性能对比</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <div id="performance-chart" style="height: 400px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">选择您的套餐</h2>
+                <p class="text-xl text-gray-600">多种配置可选，满足不同需求</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                
+                <div class="price-card bg-gray-50 rounded-2xl p-8">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">标准版</h3>
+                        <div class="text-4xl font-bold text-blue-600 mb-2">¥2,499</div>
+                        <div class="text-gray-600">轻度用户首选</div>
+                    </div>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>LensX 硬件套装</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>基础 AI 功能 (离线翻译/搜索)</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>8小时续航</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>1年硬件质保</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-gray-200 text-gray-800 py-3 rounded-full font-medium hover:bg-gray-300 transition-colors">
+                        选择标准版
+                    </button>
+                </div>
+
+                <div class="price-card bg-gray-50 rounded-2xl p-8">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">旗舰版</h3>
+                        <div class="text-4xl font-bold text-blue-600 mb-2">¥3,499</div>
+                        <div class="text-gray-600">核心用户推荐</div>
+                    </div>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>LensX 硬件套装</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>全部 AI 功能解锁</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>12小时超长续航 + 双倍存储</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>专业配件套装</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-gray-200 text-gray-800 py-3 rounded-full font-medium hover:bg-gray-300 transition-colors">
+                        选择旗舰版
+                    </button>
+                </div>
+
+                <div class="price-card featured bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-medium">尊享推荐</div>
+                    </div>
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">尊享套装</h3>
+                        <div class="text-4xl font-bold text-blue-600 mb-2">¥3,699</div>
+                        <div class="text-gray-600">长期用户最优选</div>
+                    </div>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>LensX 硬件套装</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>全部 AI 功能解锁</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>12小时超长续航 + 双倍存储</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>专业配件套装</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span>赠送 2 年 AI 服务会员</span>
+                        </div>
+                    </div>
+                    <button class="w-full bg-blue-600 text-white py-3 rounded-full font-medium hover:bg-blue-700 transition-colors">
+                        选择尊享套装
+                    </button>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">预约体验</h2>
+                <p class="text-xl text-gray-600">填写表单，我们将为您安排专属体验</p>
+            </div>
+            
+            <div class="bg-white rounded-2xl p-8 shadow-lg">
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">姓名</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="请输入您的姓名">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">电话</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="请输入您的电话">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">邮箱</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="请输入您的邮箱">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">感兴趣的产品</label>
+                        <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            <option>标准版</option>
+                            <option>旗舰版</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">留言</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="请告诉我们您的需求..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-blue-600 text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition-colors">
+                            提交预约
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center">
+                <div class="text-2xl font-bold text-gradient mb-4">LensX</div>
+                <p class="text-gray-400 mb-6">不止是工具，是你生活的延伸</p>
+                <div class="border-t border-gray-800 pt-6">
+                    <p class="text-gray-500">&copy; 2025 LensX. 保留所有权利。</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize performance chart
+            const chartDom = document.getElementById('performance-chart');
+            const myChart = echarts.init(chartDom);
+            
+            const option = {
+                title: {
+                    text: '性能对比',
+                    left: 'center',
+                    textStyle: {
+                        fontSize: 18,
+                        fontWeight: 'bold'
+                    }
+                },
+                tooltip: {
+                    trigger: 'axis',
+                    axisPointer: {
+                        type: 'shadow'
+                    }
+                },
+                legend: {
+                    data: ['LensX', 'Rokid', 'Xiaomi'], // <-- Names updated here
+                    bottom: 10
+                },
+                grid: {
+                    left: '3%',
+                    right: '4%',
+                    bottom: '15%',
+                    containLabel: true
+                },
+                xAxis: {
+                    type: 'category',
+                    data: ['处理能力', '续航时间', '显示质量', '连接速度', '用户体验']
+                },
+                yAxis: {
+                    type: 'value',
+                    max: 100
+                },
+                series: [
+                    {
+                        name: 'LensX',
+                        type: 'bar',
+                        data: [95, 90, 92, 88, 94],
+                        itemStyle: {
+                            color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
+                                { offset: 0, color: '#83bff6' },
+                                { offset: 0.5, color: '#188df0' },
+                                { offset: 1, color: '#188df0' }
+                            ])
+                        }
+                    },
+                    {
+                        name: 'Rokid', // <-- Name updated here
+                        type: 'bar',
+                        data: [78, 82, 85, 79, 81],
+                        itemStyle: {
+                            color: '#91cc75'
+                        }
+                    },
+                    {
+                        name: 'Xiaomi', // <-- Name updated here
+                        type: 'bar',
+                        data: [72, 88, 79, 85, 77],
+                        itemStyle: {
+                            color: '#fac858'
+                        }
+                    }
+                ]
+            };
+            
+            myChart.setOption(option);
+            
+            // Responsive chart
+            window.addEventListener('resize', function() {
+                myChart.resize();
+            });
+
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Form submission
+            const form = document.getElementById('contact-form');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show success message
+                const button = form.querySelector('button[type="submit"]');
+                const originalText = button.textContent;
+                button.textContent = '提交成功！';
+                button.classList.add('bg-green-600');
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.classList.remove('bg-green-600');
+                    form.reset();
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
